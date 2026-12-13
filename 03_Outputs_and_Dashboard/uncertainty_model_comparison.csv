@@ -1,0 +1,5 @@
+model,phm2012_score,test11_mae_min,test11_rmse_min,picp_80_coverage,mpiw_all_min,calm_width_min,active_width_min,h4_shrinkage_pct
+PG-CQR Hybrid (Ours: HGBR+Ridge),0.2319,46.0,57.9,1.0,185.6,226.2,77.3,65.8
+Q-RandomForest (100 trees),0.1831,49.4,60.6,0.818,163.5,200.1,65.9,67.0
+Q-HistGBR (Pinball Quantile),0.1707,51.7,61.6,1.0,187.8,229.6,76.4,66.7
+Q-ExtraTrees (120 trees),0.0829,63.2,69.5,0.818,181.4,229.8,52.2,77.3

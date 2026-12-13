@@ -1,0 +1,5 @@
+model_family,lobo_capped_mae_h,lobo_active_2h_mae_h,test11_mae_h,test11_mae_min,test11_rmse_h,phm2012_score
+HistGradientBoosting Regressor,0.53,0.427,0.771,46.3,0.973,0.232
+Random Forest Regressor (150 trees),0.529,0.437,0.819,49.2,1.01,0.187
+Ridge Regression (Scaled L2 Linear),0.517,0.559,0.794,47.6,0.949,0.138
+Extra Trees Regressor (150 trees),0.573,0.515,1.052,63.1,1.155,0.081

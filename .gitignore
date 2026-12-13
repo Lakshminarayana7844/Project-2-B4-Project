@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw 3.5 GB PRONOSTIA dataset (>100,000 CSV files exceeds GitHub repo size limit).
+# Download instructions are in 01_Data/README.md; all extracted features (20 MB)
+# are included in 03_Outputs_and_Dashboard/.
+01_Data/phm-ieee-2012-data-challenge-dataset/

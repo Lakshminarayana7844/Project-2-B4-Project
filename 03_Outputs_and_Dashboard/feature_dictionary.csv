@@ -1,0 +1,61 @@
+column,group,meaning
+split,Metadata / Target,"Identifier, time axis, or RUL target"
+bearing_id,Metadata / Target,"Identifier, time axis, or RUL target"
+condition,Metadata / Target,"Identifier, time axis, or RUL target"
+step_idx,Metadata / Target,"Identifier, time axis, or RUL target"
+elapsed_s,Metadata / Target,"Identifier, time axis, or RUL target"
+elapsed_h,Metadata / Target,"Identifier, time axis, or RUL target"
+rul_s,Metadata / Target,"Identifier, time axis, or RUL target"
+rul_h,Metadata / Target,"Identifier, time axis, or RUL target"
+rpm,Operating Context,"Shaft speed, load, or elapsed min"
+load_n,Operating Context,"Shaft speed, load, or elapsed min"
+elapsed_min,Operating Context,"Shaft speed, load, or elapsed min"
+rms_mag,Time Domain,"0.1 s burst loudness, spread, or spikiness"
+rms_h,Time Domain,"0.1 s burst loudness, spread, or spikiness"
+std_h,Time Domain,"0.1 s burst loudness, spread, or spikiness"
+mean_abs_h,Time Domain,"0.1 s burst loudness, spread, or spikiness"
+peak_h,Time Domain,"0.1 s burst loudness, spread, or spikiness"
+p2p_h,Time Domain,"0.1 s burst loudness, spread, or spikiness"
+skewness_h,Time Domain,"0.1 s burst loudness, spread, or spikiness"
+kurtosis_h,Time Domain,"0.1 s burst loudness, spread, or spikiness"
+crest_factor_h,Time Domain,"0.1 s burst loudness, spread, or spikiness"
+spec_centroid_h,Frequency Domain (FFT),25.6 kHz FFT spectrum or band
+spec_entropy_h,Frequency Domain (FFT),25.6 kHz FFT spectrum or band
+dom_freq_h,Frequency Domain (FFT),25.6 kHz FFT spectrum or band
+band_low_h,Frequency Domain (FFT),25.6 kHz FFT spectrum or band
+band_mid_h,Frequency Domain (FFT),25.6 kHz FFT spectrum or band
+band_high_h,Frequency Domain (FFT),25.6 kHz FFT spectrum or band
+rms_v,Time Domain,"0.1 s burst loudness, spread, or spikiness"
+std_v,Time Domain,"0.1 s burst loudness, spread, or spikiness"
+mean_abs_v,Time Domain,"0.1 s burst loudness, spread, or spikiness"
+peak_v,Time Domain,"0.1 s burst loudness, spread, or spikiness"
+p2p_v,Time Domain,"0.1 s burst loudness, spread, or spikiness"
+skewness_v,Time Domain,"0.1 s burst loudness, spread, or spikiness"
+kurtosis_v,Time Domain,"0.1 s burst loudness, spread, or spikiness"
+crest_factor_v,Time Domain,"0.1 s burst loudness, spread, or spikiness"
+spec_centroid_v,Frequency Domain (FFT),25.6 kHz FFT spectrum or band
+spec_entropy_v,Frequency Domain (FFT),25.6 kHz FFT spectrum or band
+dom_freq_v,Frequency Domain (FFT),25.6 kHz FFT spectrum or band
+band_low_v,Frequency Domain (FFT),25.6 kHz FFT spectrum or band
+band_mid_v,Frequency Domain (FFT),25.6 kHz FFT spectrum or band
+band_high_v,Frequency Domain (FFT),25.6 kHz FFT spectrum or band
+rms_h_norm,Own-Start Ratio (H2),Ratio vs bearing first-5-min median
+rms_v_norm,Own-Start Ratio (H2),Ratio vs bearing first-5-min median
+rms_mag_norm,Own-Start Ratio (H2),Ratio vs bearing first-5-min median
+peak_h_norm,Own-Start Ratio (H2),Ratio vs bearing first-5-min median
+peak_v_norm,Own-Start Ratio (H2),Ratio vs bearing first-5-min median
+band_high_h_norm,Own-Start Ratio (H2),Ratio vs bearing first-5-min median
+band_high_v_norm,Own-Start Ratio (H2),Ratio vs bearing first-5-min median
+rms_mag_norm_roll6,Causal Rolling Trend,Backward-only smoothed level or rate
+rms_mag_norm_roll30,Causal Rolling Trend,Backward-only smoothed level or rate
+rms_mag_norm_roll90,Causal Rolling Trend,Backward-only smoothed level or rate
+rms_h_norm_roll30,Causal Rolling Trend,Backward-only smoothed level or rate
+rms_v_norm_roll30,Causal Rolling Trend,Backward-only smoothed level or rate
+band_high_h_norm_roll30,Causal Rolling Trend,Backward-only smoothed level or rate
+kurtosis_h_roll30,Causal Rolling Trend,Backward-only smoothed level or rate
+kurtosis_v_roll30,Causal Rolling Trend,Backward-only smoothed level or rate
+rms_mag_norm_std30,Causal Rolling Trend,Backward-only smoothed level or rate
+rms_mag_norm_cummax,Causal Rolling Trend,Backward-only smoothed level or rate
+rms_mag_norm_slope30,Causal Rolling Trend,Backward-only smoothed level or rate
+rms_mag_norm_slope90,Causal Rolling Trend,Backward-only smoothed level or rate
+degraded_flag_1p5x,Onset Indicator (H3),1 once 5-min RMS >= 1.5x own start
