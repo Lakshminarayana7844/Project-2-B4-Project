@@ -1,0 +1,4 @@
+model,lobo_active_mae_min,test11_mae_min,test11_rmse_min,phm2012_score
+Naive Mean RUL (Constant),36.70,50.76,54.25,0.1252
+Simple Linear RMS Regression,35.57,62.04,65.51,0.0890
+1D-CNN + LSTM (5-seed mean +/- std),43.54 +/- 2.38,69.85 +/- 5.66,76.36,0.0923 +/- 0.0232

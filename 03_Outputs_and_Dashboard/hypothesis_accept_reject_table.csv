@@ -1,0 +1,6 @@
+hypothesis,metric,accept_rule,observed,verdict
+H1 (Dual-axis H+V + spikes + FFT),LOBO <=2h MAE & Test PHM,Beat loudness-only baseline on both LOBO MAE (<0.653 h) and PHM (>0.173),"LOBO 0.427 h (-34.6%), PHM 0.232 (+34.1%)",ACCEPTED
+H2 (1.0x own-start baseline scaling),Test PHM Score,Improve Test PHM over raw unnormalized features (>0.109),PHM 0.232 vs 0.109 (+112.8%),ACCEPTED
+H3 (2.0 h piece-wise RUL cap),LOBO <=2h MAE & Test PHM,Beat unbounded linear RUL on LOBO MAE (<0.857 h) and PHM (>0.094),"LOBO 0.427 h (-50.2%), PHM 0.232 (+146.8%)",ACCEPTED
+H4 (Narrowing uncertainty + 20g gate),Active shrinkage & 80% PICP,80% PICP >= 80% on Test11 AND active width shrinks >= 30% vs calm,"100.0% (11/11) PICP, 65.8% shrinkage (226.2 -> 77.3 min)",ACCEPTED
+"H5 (Causal rolling smoothing, teammate)",Wear monotonicity & Test PHM,Increase monotonicity (>0.011) and beat unsmoothed PHM (>0.109),"Monotonicity 0.268 (>24x), PHM 0.232",ACCEPTED
