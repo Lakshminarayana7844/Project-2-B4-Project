@@ -4,9 +4,10 @@
 **Dataset:** IEEE PHM 2012 PRONOSTIA Bearing Benchmark  
 
 ## Reproducibility & Setup
-Install pinned dependencies from `requirements.txt` and run notebooks `01` to `05` in order (`Restart & Run All` verified):
+Install pinned dependencies from `requirements.txt` and rebuild all notebooks and outputs with a single command (`Restart & Run All` verified):
 ```bash
 pip install -r requirements.txt
+python reproduce_pipeline.py
 ```
 
 ## Team Contributions
